@@ -1,0 +1,8 @@
+CC = gcc
+target = cpu.exe
+
+all:
+	$(CC) cpu.c -o $(target) -pthread
+
+clean:
+	del cpu.exe

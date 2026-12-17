@@ -3,6 +3,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
+#include <pthread.h>
 
 // These are just simple values that can be moved around for removing software defined memory limits for turing completeness
 #define STACK_SIZE 65536
@@ -522,7 +523,7 @@ int main() {
                 SIZ(&cpu);
                 break;
             case 29:
-                MUL(&cpu);
+                MLT(&cpu);
                 break;
             case 30:
                 DIV(&cpu);
